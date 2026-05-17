@@ -225,7 +225,7 @@ sales-analytics-powerbi/
 
 ```bash
 # Clone the repository
-git clone [https://github.com/youssef-azam-tachData-analytics-task-orion360.git](https://github.com/youssef-azam-tach/Data-analytics-task-orion360)
+git clone https://github.com/youssef-azam-tachData-analytics-task-orion360.git
 cd sales-analytics-powerbi
 
 # Create a virtual environment
