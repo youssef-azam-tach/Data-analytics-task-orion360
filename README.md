@@ -225,7 +225,7 @@ sales-analytics-powerbi/
 
 ```bash
 # Clone the repository
-git clone https://github.com/youssef-azam-tachData-analytics-task-orion360.git
+git clone [https://github.com/youssef-azam-tachData-analytics-task-orion360.git](https://github.com/youssef-azam-tach/Data-analytics-task-orion360)
 cd sales-analytics-powerbi
 
 # Create a virtual environment
@@ -242,15 +242,6 @@ pip install pandas openpyxl
 1. Open and run `Scripts/Sales_ETL_Pipeline.ipynb` to process the sales data
 2. Open and run `Scripts/Forcast_ETL_Pipeline.ipynb` to process the forecast data
 3. Open `Output/Sales Dashborad.pbix` in Power BI Desktop to explore the dashboard
-
----
-
-## Future Enhancements
-
-- Introduce a unique order identifier or timestamp
-- Load the final model into a data warehouse (Snowflake, BigQuery, or Redshift)
-- Automate incremental ETL pipelines
-- Enhance forecasting logic with statistical or machine learning methods
 
 ---
 
